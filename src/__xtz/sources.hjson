@@ -4,24 +4,24 @@
 {
 	darwin-arm64: {
 		accuser: {
-			sha256: 03058b082dc155d76f322155b050581956ac613c969030ae4807862f87aa8ef5
-			url: https://github.com/tez-capital/tezos-macos-pipeline/releases/download/octez-v25.3-2026-10-20_09-39/octez-accuser
-			version: "25.3"
+			sha256: 52f4ac2e5d96bf326c2051bf7a7f0392375e9f19c201c068efe8f882171d298d
+			url: https://github.com/tez-capital/tezos-macos-pipeline/releases/download/octez-v26.0-2026-11-30_12-52/octez-accuser
+			version: "26.0"
 		}
 		baker: {
-			sha256: ed222561ce030c832e47268c6ee909818e7a0bb257197b8ac313c757ef077aa2
-			url: https://github.com/tez-capital/tezos-macos-pipeline/releases/download/octez-v25.3-2026-10-20_09-39/octez-baker
-			version: "25.3"
+			sha256: 52e421a843158a5337a2f4db43987a6aee9e78377ed0cb8b678e481fd8ea61ed
+			url: https://github.com/tez-capital/tezos-macos-pipeline/releases/download/octez-v26.0-2026-11-30_12-52/octez-baker
+			version: "26.0"
 		}
 		client: {
-			sha256: f6f81a1cb51d085775dd49a0b2c958551c1b3cf2048cb1cbbcace13278e58ee5
-			url: https://github.com/tez-capital/tezos-macos-pipeline/releases/download/octez-v25.3-2026-10-20_09-39/octez-client
-			version: "25.3"
+			sha256: 1d4fd8260726a79e4cf7c3044cf9ad5efd06dc0640b085917e56b8ed0b802370
+			url: https://github.com/tez-capital/tezos-macos-pipeline/releases/download/octez-v26.0-2026-11-30_12-52/octez-client
+			version: "26.0"
 		}
 		node: {
-			sha256: 6ac27f3d2b1776f132b4ccb1524fac31613b7f7cfc1aedf6481451b4d72347e9
-			url: https://github.com/tez-capital/tezos-macos-pipeline/releases/download/octez-v25.3-2026-10-20_09-39/octez-node
-			version: "25.3"
+			sha256: 0381be4b98bf02e118c57cb35d04d5ecc47bb3b7c1b83089ee67a13d81fdcbbe
+			url: https://github.com/tez-capital/tezos-macos-pipeline/releases/download/octez-v26.0-2026-11-30_12-52/octez-node
+			version: "26.0"
 		}
 		prism: {
 			sha256: a9352724d479fcdce5eccc63b340cc3c82ccebd50c5e25bc9627da3b9898feaa

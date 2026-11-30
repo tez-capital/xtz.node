@@ -1,6 +1,6 @@
 {
     "id": "xtz.node",
-    "version": "25.3.2+U",
+    "version": "26.0.0+U2",
     "dependencies": [
         {
             "id": "xtz.base"
