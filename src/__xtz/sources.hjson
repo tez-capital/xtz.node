@@ -32,35 +32,35 @@
 	linux-arm64: {
 		accuser: {
 			mirrors: {
-				gitlab: https://gitlab.com/api/v4/projects/3836952/packages/generic/octez-binaries-25.3/25.3/arm64-octez-accuser
+				gitlab: https://gitlab.com/api/v4/projects/3836952/packages/generic/octez-binaries-26.0/26.0/arm64-octez-accuser
 			}
-			sha256: 04ddb325ba5620afd613d9c20e731388c96e63525af541e8a43a9a2bd2fa29a9
-			url: https://octez.tezos.com/releases/octez-v25.3/binaries/arm64/octez-accuser
-			version: "25.3"
+			sha256: 8c61d6e708fdcf1c7ee24e1e22caf2e16632c15cf87f555078508dba16e21434
+			url: https://octez.tezos.com/releases/octez-v26.0/binaries/arm64/octez-accuser
+			version: "26.0"
 		}
 		baker: {
 			mirrors: {
-				gitlab: https://gitlab.com/api/v4/projects/3836952/packages/generic/octez-binaries-25.3/25.3/arm64-octez-baker
+				gitlab: https://gitlab.com/api/v4/projects/3836952/packages/generic/octez-binaries-26.0/26.0/arm64-octez-baker
 			}
-			sha256: 59714c82f92b8dbf8edeff78efa185151c5f612f7e36a83e2c7be1a27a6007c1
-			url: https://octez.tezos.com/releases/octez-v25.3/binaries/arm64/octez-baker
-			version: "25.3"
+			sha256: 00d66c897e008ec6173d87d0ac6ae70ee28bb576a57a543b337a8d1419c9d4d0
+			url: https://octez.tezos.com/releases/octez-v26.0/binaries/arm64/octez-baker
+			version: "26.0"
 		}
 		client: {
 			mirrors: {
-				gitlab: https://gitlab.com/api/v4/projects/3836952/packages/generic/octez-binaries-25.3/25.3/arm64-octez-client
+				gitlab: https://gitlab.com/api/v4/projects/3836952/packages/generic/octez-binaries-26.0/26.0/arm64-octez-client
 			}
-			sha256: 52247317d1a2db802132a13264a599852028f1eb007f7104427f1c16f782c395
-			url: https://octez.tezos.com/releases/octez-v25.3/binaries/arm64/octez-client
-			version: "25.3"
+			sha256: 243e69db78fdb1896d557d9595315fa6f1d19deaffe461698bf8d1d4b5926d07
+			url: https://octez.tezos.com/releases/octez-v26.0/binaries/arm64/octez-client
+			version: "26.0"
 		}
 		node: {
 			mirrors: {
-				gitlab: https://gitlab.com/api/v4/projects/3836952/packages/generic/octez-binaries-25.3/25.3/arm64-octez-node
+				gitlab: https://gitlab.com/api/v4/projects/3836952/packages/generic/octez-binaries-26.0/26.0/arm64-octez-node
 			}
-			sha256: 7941dc073fdef8968ac5f40c697505c6589d118b439edb5bc9c02a0dd48bc910
-			url: https://octez.tezos.com/releases/octez-v25.3/binaries/arm64/octez-node
-			version: "25.3"
+			sha256: e2619e8a023e178d57aa9b0261716a48d18886dd6559987f68e297ced5da066d
+			url: https://octez.tezos.com/releases/octez-v26.0/binaries/arm64/octez-node
+			version: "26.0"
 		}
 		prism: {
 			sha256: 4b8b51bc6bf7a4de3938a1aa36e4d6bc07dcceebe9de5052ad1d2f158ba550b3
@@ -71,35 +71,35 @@
 	linux-x86_64: {
 		accuser: {
 			mirrors: {
-				gitlab: https://gitlab.com/api/v4/projects/3836952/packages/generic/octez-binaries-25.3/25.3/x86_64-octez-accuser
+				gitlab: https://gitlab.com/api/v4/projects/3836952/packages/generic/octez-binaries-26.0/26.0/x86_64-octez-accuser
 			}
-			sha256: 39143711a4322e03890f2c8ea2b67ee7df4b26d21985d0275a38873479323456
-			url: https://octez.tezos.com/releases/octez-v25.3/binaries/x86_64/octez-accuser
-			version: "25.3"
+			sha256: 0661da263f381959b10ddc96e3a5f6ca78751d435ed0008897df0f1d88d65075
+			url: https://octez.tezos.com/releases/octez-v26.0/binaries/x86_64/octez-accuser
+			version: "26.0"
 		}
 		baker: {
 			mirrors: {
-				gitlab: https://gitlab.com/api/v4/projects/3836952/packages/generic/octez-binaries-25.3/25.3/x86_64-octez-baker
+				gitlab: https://gitlab.com/api/v4/projects/3836952/packages/generic/octez-binaries-26.0/26.0/x86_64-octez-baker
 			}
-			sha256: a77e0adaa5c0bb3129598c7fef1d147f20438c5f9da858d45f1540757347e4f3
-			url: https://octez.tezos.com/releases/octez-v25.3/binaries/x86_64/octez-baker
-			version: "25.3"
+			sha256: cb5868221bc8e138ed414de48cbefd2f44e45dcfc4de70e01941a2ba3416ea94
+			url: https://octez.tezos.com/releases/octez-v26.0/binaries/x86_64/octez-baker
+			version: "26.0"
 		}
 		client: {
 			mirrors: {
-				gitlab: https://gitlab.com/api/v4/projects/3836952/packages/generic/octez-binaries-25.3/25.3/x86_64-octez-client
+				gitlab: https://gitlab.com/api/v4/projects/3836952/packages/generic/octez-binaries-26.0/26.0/x86_64-octez-client
 			}
-			sha256: 2e03901db6e0eab373e16ecf1d37055f6adf8a300a3cbed449eb61e45a511b63
-			url: https://octez.tezos.com/releases/octez-v25.3/binaries/x86_64/octez-client
-			version: "25.3"
+			sha256: 508a2c7dfa12ab6f09e790ee8e8130909e9780bd402f944f59de34b6f9a27b38
+			url: https://octez.tezos.com/releases/octez-v26.0/binaries/x86_64/octez-client
+			version: "26.0"
 		}
 		node: {
 			mirrors: {
-				gitlab: https://gitlab.com/api/v4/projects/3836952/packages/generic/octez-binaries-25.3/25.3/x86_64-octez-node
+				gitlab: https://gitlab.com/api/v4/projects/3836952/packages/generic/octez-binaries-26.0/26.0/x86_64-octez-node
 			}
-			sha256: a4d6e3f457ba4d720fb4e498fb5d327f66f5f03b6db7c54e6042eeec60616e69
-			url: https://octez.tezos.com/releases/octez-v25.3/binaries/x86_64/octez-node
-			version: "25.3"
+			sha256: 5b9d3ca8f1e7fc899e2d16a9e70be53bb24382c763d3ade30a3ce73ba2f53cfa
+			url: https://octez.tezos.com/releases/octez-v26.0/binaries/x86_64/octez-node
+			version: "26.0"
 		}
 		prism: {
 			sha256: 184e10f55a2b5de60a26682207325d3b0addfcce5e02f328be37272013dd2445
